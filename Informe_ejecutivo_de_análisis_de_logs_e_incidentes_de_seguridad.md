@@ -1,6 +1,6 @@
 # Informe administrativo y ejecutivo de análisis de logs e incidentes de seguridad
 
-**Autor** Flora Costagliola\
+**Autor:** Flora Costagliola\
 **Proyecto:** Análisis forense de logs y respuesta a incidentes (infraestructura web, API, SSH y firewall)\
 **Tipo de análisis:** Análisis de log multi-servicio con Splunk Enterprise y validación manual\
 **Entorno:** Laboratorio (kali-lab, índice `soc_lab`)\
